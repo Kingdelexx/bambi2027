@@ -1,0 +1,240 @@
+@import "tailwindcss";
+
+:root {
+  --color-red: #C81724;
+  --color-green: #075C32;
+  --color-ivory: #FFFDF7;
+  --color-gold: #D9A441;
+  --color-burgundy: #781A3A;
+  --color-pink: #E9A1B8;
+  --color-cream: #F7EFE8;
+  --color-espresso: #3D2525;
+  --color-white: #FFFFFF;
+}
+
+@theme inline {
+  --color-wedding-red: var(--color-red);
+  --color-wedding-green: var(--color-green);
+  --color-wedding-ivory: var(--color-ivory);
+  --color-wedding-gold: var(--color-gold);
+  --color-wedding-burgundy: var(--color-burgundy);
+  --color-wedding-pink: var(--color-pink);
+  --color-wedding-cream: var(--color-cream);
+  --color-wedding-espresso: var(--color-espresso);
+
+  --font-display: var(--font-cormorant), Georgia, serif;
+  --font-serif-title: var(--font-playfair), Georgia, serif;
+  --font-sans: var(--font-dm-sans), system-ui, -apple-system, sans-serif;
+  --font-script: var(--font-script-hand), cursive;
+}
+
+html {
+  background-color: var(--color-ivory);
+  color: var(--color-espresso);
+  scroll-behavior: auto;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-ivory);
+  color: var(--color-espresso);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Lenis recommended styles */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+/* Editorial Cotton Paper Texture */
+.paper-surface {
+  background-color: #FFFDF7;
+  background-image:
+    radial-gradient(at 20% 25%, rgba(247, 239, 232, 0.85) 0px, transparent 55%),
+    radial-gradient(at 80% 75%, rgba(233, 161, 184, 0.08) 0px, transparent 50%),
+    repeating-linear-gradient(
+      0deg,
+      rgba(61, 37, 37, 0.012) 0px,
+      rgba(61, 37, 37, 0.012) 1px,
+      transparent 1px,
+      transparent 3px
+    ),
+    repeating-linear-gradient(
+      90deg,
+      rgba(61, 37, 37, 0.01) 0px,
+      rgba(61, 37, 37, 0.01) 1px,
+      transparent 1px,
+      transparent 3px
+    );
+}
+
+.paper-cover {
+  background-color: #781A3A;
+  background-image:
+    radial-gradient(circle at 30% 20%, rgba(217, 164, 65, 0.14) 0%, transparent 55%),
+    radial-gradient(circle at 80% 85%, rgba(200, 23, 36, 0.22) 0%, transparent 55%),
+    repeating-linear-gradient(
+      45deg,
+      rgba(255, 253, 247, 0.018) 0px,
+      rgba(255, 253, 247, 0.018) 1px,
+      transparent 1px,
+      transparent 4px
+    );
+}
+
+/* Subtle Yoruba / Nigerian Aso-Oke inspired woven border */
+.aso-oke-border {
+  background-image: repeating-linear-gradient(
+    90deg,
+    #781A3A 0px,
+    #781A3A 8px,
+    #D9A441 8px,
+    #D9A441 10px,
+    #075C32 10px,
+    #075C32 16px,
+    #E9A1B8 16px,
+    #E9A1B8 19px,
+    #C81724 19px,
+    #C81724 25px,
+    #D9A441 25px,
+    #D9A441 27px
+  );
+}
+
+/* 3D Book Utilities */
+.book-stage {
+  perspective: 2200px;
+  perspective-origin: 50% 48%;
+}
+
+.book-preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.book-face {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.book-face-back {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  transform: rotateY(180deg);
+}
+
+.book-face-back-x {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  transform: rotateX(180deg);
+}
+
+/* Gold foil text accent */
+.gold-foil-text {
+  background: linear-gradient(135deg, #b88428 0%, #e7c26d 45%, #d9a441 75%, #9f6f1c 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Flowing silk fabric wave animations (mobile backdrop) */
+@keyframes silkDriftSlow {
+  0% {
+    transform: translate3d(-6%, 0px, 0) scaleY(1);
+  }
+  50% {
+    transform: translate3d(6%, 10px, 0) scaleY(1.06);
+  }
+  100% {
+    transform: translate3d(-6%, 0px, 0) scaleY(1);
+  }
+}
+
+@keyframes silkDriftReverse {
+  0% {
+    transform: translate3d(6%, 6px, 0) scaleY(1.04);
+  }
+  50% {
+    transform: translate3d(-6%, -8px, 0) scaleY(0.96);
+  }
+  100% {
+    transform: translate3d(6%, 6px, 0) scaleY(1.04);
+  }
+}
+
+.animate-silk-drift-slow {
+  animation: silkDriftSlow 11s ease-in-out infinite;
+  will-change: transform;
+}
+
+.animate-silk-drift-reverse {
+  animation: silkDriftReverse 14s ease-in-out infinite;
+  will-change: transform;
+}
+
+/* Soft romantic camera drift on engagement photographs */
+@keyframes photoDrift {
+  0% {
+    transform: scale(1) translate3d(0, 0, 0);
+  }
+  50% {
+    transform: scale(1.045) translate3d(-0.6%, -0.8%, 0);
+  }
+  100% {
+    transform: scale(1) translate3d(0, 0, 0);
+  }
+}
+
+.animate-photo-drift {
+  animation: photoDrift 18s ease-in-out infinite;
+  will-change: transform;
+}
+
+/* Subtle line-drawing monogram stroke animation */
+@keyframes monogramDraw {
+  0% {
+    stroke-dashoffset: 320;
+    opacity: 0.35;
+  }
+  100% {
+    stroke-dashoffset: 0;
+    opacity: 1;
+  }
+}
+
+.animate-monogram-draw {
+  stroke-dasharray: 320;
+  animation: monogramDraw 2.6s ease-out forwards;
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Accessible focus ring */
+:focus-visible {
+  outline: 2px solid #D9A441;
+  outline-offset: 3px;
+}
