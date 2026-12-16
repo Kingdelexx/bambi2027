@@ -130,7 +130,7 @@ export function AudioPlayer() {
 
   return (
     <div
-      className="fixed bottom-5 right-5 z-40 flex items-center gap-2 rounded-full border border-[#D9A441]/45 bg-[#FFFDF7]/92 px-3.5 py-2 shadow-lg backdrop-blur-md"
+      className="fixed bottom-5 left-5 z-40 flex items-center gap-2 rounded-full border border-[#D9A441]/45 bg-[#FFFDF7]/92 px-3.5 py-2 shadow-lg backdrop-blur-md"
       role="region"
       aria-label="Wedding soundtrack player"
     >

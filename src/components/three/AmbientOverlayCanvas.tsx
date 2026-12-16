@@ -32,11 +32,12 @@ export function AmbientOverlayCanvas() {
 
   return (
     <div
-      className="pointer-events-none fixed inset-0 z-30 opacity-80"
+      className="pointer-events-none fixed inset-0 z-30 opacity-80 [&_*]:pointer-events-none"
       aria-hidden="true"
     >
       <Canvas
         dpr={[1, 1.5]}
+        style={{ pointerEvents: "none" }}
         camera={{ position: [0, 0, 4.6], fov: 40 }}
         gl={{ antialias: true, alpha: true, powerPreference: "high-performance" }}
       >

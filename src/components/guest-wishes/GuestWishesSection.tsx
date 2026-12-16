@@ -32,14 +32,14 @@ export function GuestWishesSection() {
           </p>
         </div>
 
-        <div className="paper-surface mt-10 border border-[#D9A441]/35 p-4 shadow-sm sm:p-8">
+        <div className="paper-surface relative z-20 mt-10 border border-[#D9A441]/35 p-4 shadow-sm sm:p-8">
           {formUrl ? (
             <div className="space-y-6">
-              <div className="overflow-hidden border border-[#D9A441]/25 bg-white">
+              <div className="relative z-20 overflow-hidden border border-[#D9A441]/25 bg-white">
                 <iframe
                   src={embedUrl}
                   title="Bambi2027 Guest Wishes Google Form"
-                  className="h-[580px] w-full border-0"
+                  className="pointer-events-auto h-[580px] w-full border-0"
                   loading="lazy"
                 >
                   Loading Guest Wishes form…
