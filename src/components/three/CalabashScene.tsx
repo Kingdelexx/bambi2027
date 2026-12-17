@@ -21,12 +21,13 @@ interface FloatingPetalData {
  * Generates a procedural carved calabash texture inspired by traditional
  * Nigerian / Yoruba gourd pyrography (warm ochre, burnt umber & geometric bands).
  */
-function createCarvedCalabashTextures(): {
+function createCarvedCalabashTextures(size = 1024): {
   map: THREE.CanvasTexture;
   bumpMap: THREE.CanvasTexture;
 } {
-  const width = 1024;
-  const height = 1024;
+  const width = size;
+  const height = size;
+  const scale = size / 1024;
 
   const colorCanvas = document.createElement("canvas");
   colorCanvas.width = width;
@@ -50,71 +51,72 @@ function createCarvedCalabashTextures(): {
   bCtx.fillStyle = "#808080";
   bCtx.fillRect(0, 0, width, height);
 
-  for (let i = 0; i < 600; i++) {
+  const grainCount = Math.round(600 * scale);
+  for (let i = 0; i < grainCount; i++) {
     const x = Math.random() * width;
     const y = Math.random() * height;
-    const r = Math.random() * 2 + 0.5;
+    const r = (Math.random() * 2 + 0.5) * scale;
     ctx.fillStyle = `rgba(74, 37, 17, ${Math.random() * 0.12})`;
     ctx.beginPath();
     ctx.arc(x, y, r, 0, Math.PI * 2);
     ctx.fill();
   }
 
-  const bands = [180, 220, 420, 460, 740, 780];
+  const bands = [180, 220, 420, 460, 740, 780].map((v) => v * scale);
   bands.forEach((y, idx) => {
     ctx.strokeStyle = "#361809";
-    ctx.lineWidth = idx % 2 === 0 ? 6 : 3;
+    ctx.lineWidth = (idx % 2 === 0 ? 6 : 3) * scale;
     ctx.beginPath();
     ctx.moveTo(0, y);
     ctx.lineTo(width, y);
     ctx.stroke();
 
     bCtx.strokeStyle = "#303030";
-    bCtx.lineWidth = idx % 2 === 0 ? 7 : 4;
+    bCtx.lineWidth = (idx % 2 === 0 ? 7 : 4) * scale;
     bCtx.beginPath();
     bCtx.moveTo(0, y);
     bCtx.lineTo(width, y);
     bCtx.stroke();
   });
 
-  const step = 64;
+  const step = 64 * scale;
   ctx.strokeStyle = "#2f1407";
-  ctx.lineWidth = 4;
+  ctx.lineWidth = 4 * scale;
   bCtx.strokeStyle = "#262626";
-  bCtx.lineWidth = 5;
+  bCtx.lineWidth = 5 * scale;
 
   for (let x = 0; x < width; x += step) {
     ctx.beginPath();
-    ctx.moveTo(x, 220);
-    ctx.lineTo(x + step / 2, 420);
-    ctx.lineTo(x + step, 220);
+    ctx.moveTo(x, 220 * scale);
+    ctx.lineTo(x + step / 2, 420 * scale);
+    ctx.lineTo(x + step, 220 * scale);
     ctx.stroke();
 
     bCtx.beginPath();
-    bCtx.moveTo(x, 220);
-    bCtx.lineTo(x + step / 2, 420);
-    bCtx.lineTo(x + step, 220);
+    bCtx.moveTo(x, 220 * scale);
+    bCtx.lineTo(x + step / 2, 420 * scale);
+    bCtx.lineTo(x + step, 220 * scale);
     bCtx.stroke();
 
     ctx.beginPath();
-    ctx.moveTo(x + step / 2, 475);
-    ctx.lineTo(x + step, 600);
-    ctx.lineTo(x + step / 2, 725);
-    ctx.lineTo(x, 600);
+    ctx.moveTo(x + step / 2, 475 * scale);
+    ctx.lineTo(x + step, 600 * scale);
+    ctx.lineTo(x + step / 2, 725 * scale);
+    ctx.lineTo(x, 600 * scale);
     ctx.closePath();
     ctx.stroke();
 
     bCtx.beginPath();
-    bCtx.moveTo(x + step / 2, 475);
-    bCtx.lineTo(x + step, 600);
-    bCtx.lineTo(x + step / 2, 725);
-    bCtx.lineTo(x, 600);
+    bCtx.moveTo(x + step / 2, 475 * scale);
+    bCtx.lineTo(x + step, 600 * scale);
+    bCtx.lineTo(x + step / 2, 725 * scale);
+    bCtx.lineTo(x, 600 * scale);
     bCtx.closePath();
     bCtx.stroke();
 
     ctx.fillStyle = "#e6b85c";
     ctx.beginPath();
-    ctx.arc(x + step / 2, 600, 7, 0, Math.PI * 2);
+    ctx.arc(x + step / 2, 600 * scale, 7 * scale, 0, Math.PI * 2);
     ctx.fill();
   }
 
@@ -252,7 +254,9 @@ export function CalabashScene({ reducedMotion }: CalabashSceneProps) {
   }, []);
 
   const resources = useMemo(() => {
-    const { map, bumpMap } = createCarvedCalabashTextures();
+    const texSize =
+      typeof window !== "undefined" && window.innerWidth < 768 ? 512 : 1024;
+    const { map, bumpMap } = createCarvedCalabashTextures(texSize);
     const mainGourdGeom = createCalabashGeometry(1.0);
     const smallGourdGeom = createCalabashGeometry(0.62);
     const miniGourdGeom = createCalabashGeometry(0.24);

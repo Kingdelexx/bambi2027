@@ -24,9 +24,19 @@ export function CinematicIntro({ onComplete }: CinematicIntroProps) {
       return;
     }
 
+    if (
+      typeof window !== "undefined" &&
+      window.sessionStorage.getItem("bambi2027_intro_seen") === "1"
+    ) {
+      setVisible(false);
+      onComplete?.();
+      return;
+    }
+
     const ctx = gsap.context(() => {
       const tl = gsap.timeline({
         onComplete: () => {
+          window.sessionStorage.setItem("bambi2027_intro_seen", "1");
           setVisible(false);
           onComplete?.();
         },
@@ -34,25 +44,25 @@ export function CinematicIntro({ onComplete }: CinematicIntroProps) {
 
       tl.fromTo(
         monogramRef.current,
-        { opacity: 0, y: 18, scale: 0.96 },
-        { opacity: 1, y: 0, scale: 1, duration: 0.85, ease: "power3.out" }
+        { opacity: 0, y: 14, scale: 0.97 },
+        { opacity: 1, y: 0, scale: 1, duration: 0.38, ease: "power3.out" }
       )
         .fromTo(
           lineRef.current,
           { scaleX: 0 },
-          { scaleX: 1, duration: 0.65, ease: "power2.inOut" },
-          "-=0.35"
+          { scaleX: 1, duration: 0.28, ease: "power2.inOut" },
+          "-=0.18"
         )
         .fromTo(
           textRef.current,
-          { opacity: 0, y: 10 },
-          { opacity: 1, y: 0, duration: 0.6, ease: "power2.out" },
-          "-=0.3"
+          { opacity: 0, y: 8 },
+          { opacity: 1, y: 0, duration: 0.28, ease: "power2.out" },
+          "-=0.14"
         )
         .to(overlayRef.current, {
           opacity: 0,
-          duration: 0.75,
-          delay: 0.55,
+          duration: 0.34,
+          delay: 0.16,
           ease: "power2.inOut",
         });
     }, overlayRef);

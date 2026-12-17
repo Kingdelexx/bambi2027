@@ -20,10 +20,12 @@ function hasWebGLSupport(): boolean {
 
 export function CalabashCanvas({ className = "" }: { className?: string }) {
   const [webglReady, setWebglReady] = useState(false);
+  const [isMobile, setIsMobile] = useState(false);
   const reducedMotion = useReducedMotion();
 
   useEffect(() => {
     setWebglReady(hasWebGLSupport());
+    setIsMobile(window.innerWidth < 768);
   }, []);
 
   if (!webglReady) {
@@ -40,9 +42,9 @@ export function CalabashCanvas({ className = "" }: { className?: string }) {
   return (
     <div className={className} aria-hidden="true">
       <Canvas
-        dpr={[1, 1.75]}
+        dpr={isMobile ? [1, 1.25] : [1, 1.65]}
         camera={{ position: [0, 0.1, 4.4], fov: 40 }}
-        gl={{ antialias: true, alpha: true, powerPreference: "high-performance" }}
+        gl={{ antialias: !isMobile, alpha: true, powerPreference: "high-performance" }}
       >
         <CalabashScene reducedMotion={reducedMotion} />
       </Canvas>

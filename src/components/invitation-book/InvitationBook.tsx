@@ -547,7 +547,7 @@ export function InvitationBook({ onJumpToSection }: InvitationBookProps) {
 
       {/* Bottom Accessible Navigation & Progress */}
       <div className="relative z-20 mt-4 flex flex-col items-center gap-2">
-        <div className="flex items-center gap-3 rounded-full border border-[#D9A441]/35 bg-[#FFFDF7]/90 px-4 py-1.5 shadow-sm backdrop-blur-sm">
+        <div className="flex items-center gap-3 rounded-full border border-[#D9A441]/35 bg-[#FFFDF7]/95 px-4 py-1.5 shadow-sm">
           <button
             type="button"
             onClick={() => goToChapter(activeIndex - 1)}

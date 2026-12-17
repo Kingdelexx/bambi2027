@@ -1,7 +1,6 @@
 "use client";
 
 import React, { useCallback, useEffect, useRef } from "react";
-import dynamic from "next/dynamic";
 import Lenis from "lenis";
 import { ensureGsapRegistered, gsap, ScrollTrigger } from "@/lib/gsap/setup";
 import { useReducedMotion } from "@/hooks/useReducedMotion";
@@ -14,14 +13,6 @@ import { RsvpSection } from "@/components/rsvp/RsvpSection";
 import { GuestWishesSection } from "@/components/guest-wishes/GuestWishesSection";
 import { Footer } from "@/components/footer/Footer";
 import { AudioPlayer } from "@/components/ui/AudioPlayer";
-
-const AmbientOverlayCanvas = dynamic(
-  () =>
-    import("@/components/three/AmbientOverlayCanvas").then(
-      (mod) => mod.AmbientOverlayCanvas
-    ),
-  { ssr: false }
-);
 
 export function WeddingExperience() {
   const lenisRef = useRef<Lenis | null>(null);
@@ -81,7 +72,6 @@ export function WeddingExperience() {
 
   return (
     <main className="relative min-h-screen w-full overflow-x-hidden">
-      <AmbientOverlayCanvas />
       <CinematicIntro />
       <InvitationBook onJumpToSection={handleJumpToSection} />
       <OurStorySection />

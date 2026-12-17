@@ -4,6 +4,7 @@ import React from "react";
 import { ExternalLink } from "lucide-react";
 import { WEDDING_INFO } from "@/lib/constants/wedding";
 import { OrnamentalDivider } from "@/components/ui/OrnamentalDivider";
+import { LazyGoogleFormFrame } from "@/components/ui/LazyGoogleFormFrame";
 
 function toGoogleFormEmbedUrl(url: string): string {
   if (!url) return "";
@@ -39,16 +40,11 @@ export function RsvpSection() {
         <div className="paper-surface relative z-20 mt-10 border border-[#D9A441]/40 p-4 shadow-sm sm:p-8">
           {formUrl ? (
             <div className="space-y-6">
-              <div className="relative z-20 overflow-hidden border border-[#D9A441]/25 bg-white">
-                <iframe
-                  src={embedUrl}
-                  title="Bambi2027 RSVP Google Form"
-                  className="pointer-events-auto h-[680px] w-full border-0"
-                  loading="lazy"
-                >
-                  Loading RSVP form…
-                </iframe>
-              </div>
+              <LazyGoogleFormFrame
+                embedUrl={embedUrl}
+                title="Bambi2027 RSVP Google Form"
+                heightClassName="h-[680px]"
+              />
 
               <div className="text-center">
                 <a
