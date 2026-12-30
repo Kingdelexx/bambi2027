@@ -1,18 +1,40 @@
 "use client";
 
 import React, { useCallback, useEffect, useRef } from "react";
+import dynamic from "next/dynamic";
 import Lenis from "lenis";
 import { ensureGsapRegistered, gsap, ScrollTrigger } from "@/lib/gsap/setup";
 import { useReducedMotion } from "@/hooks/useReducedMotion";
 import { CinematicIntro } from "@/components/intro/CinematicIntro";
 import { InvitationBook } from "@/components/invitation-book/InvitationBook";
-import { OurStorySection } from "@/components/our-story/OurStorySection";
-import { WeddingDetailsSection } from "@/components/wedding-details/WeddingDetailsSection";
-import { CountdownSection } from "@/components/countdown/CountdownSection";
-import { RsvpSection } from "@/components/rsvp/RsvpSection";
-import { GuestWishesSection } from "@/components/guest-wishes/GuestWishesSection";
-import { Footer } from "@/components/footer/Footer";
 import { AudioPlayer } from "@/components/ui/AudioPlayer";
+
+const OurStorySection = dynamic(() =>
+  import("@/components/our-story/OurStorySection").then(
+    (m) => m.OurStorySection
+  )
+);
+const WeddingDetailsSection = dynamic(() =>
+  import("@/components/wedding-details/WeddingDetailsSection").then(
+    (m) => m.WeddingDetailsSection
+  )
+);
+const CountdownSection = dynamic(() =>
+  import("@/components/countdown/CountdownSection").then(
+    (m) => m.CountdownSection
+  )
+);
+const RsvpSection = dynamic(() =>
+  import("@/components/rsvp/RsvpSection").then((m) => m.RsvpSection)
+);
+const GuestWishesSection = dynamic(() =>
+  import("@/components/guest-wishes/GuestWishesSection").then(
+    (m) => m.GuestWishesSection
+  )
+);
+const Footer = dynamic(() =>
+  import("@/components/footer/Footer").then((m) => m.Footer)
+);
 
 export function WeddingExperience() {
   const lenisRef = useRef<Lenis | null>(null);

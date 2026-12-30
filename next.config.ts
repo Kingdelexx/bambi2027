@@ -5,6 +5,9 @@ const nextConfig: NextConfig = {
     formats: ["image/avif", "image/webp"],
   },
   transpilePackages: ["three"],
+  experimental: {
+    optimizePackageImports: ["lucide-react", "three", "gsap"],
+  },
 };
 
 export default nextConfig;

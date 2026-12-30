@@ -44,17 +44,17 @@ export function OurStorySection() {
         {/* Editorial Section Header */}
         <div className="story-reveal mx-auto max-w-2xl text-center">
           <MonogramCrest className="mb-3" />
-          <span className="text-[11px] uppercase tracking-[0.38em] text-[#075C32]">
+          <span className="text-[11px] uppercase tracking-[0.38em] text-[#0B5D5B]">
             {WEDDING_INFO.brand}
           </span>
-          <h2 className="mt-3 font-display text-4xl font-medium text-[#781A3A] sm:text-5xl">
+          <h2 className="mt-3 font-display text-4xl font-medium text-[#073D3B] sm:text-5xl">
             Bamidele &amp; Abiola
           </h2>
-          <p className="mt-2 font-script text-3xl text-[#C81724]">
+          <p className="mt-2 font-script text-3xl text-[#D9A441]">
             {WEDDING_INFO.subtitle}
           </p>
           <OrnamentalDivider className="my-6" variant="gold" />
-          <p className="text-sm leading-relaxed text-[#3D2525]/80 sm:text-base">
+          <p className="text-sm leading-relaxed text-[#233332]/80 sm:text-base">
             United in love, family, and cherished Nigerian tradition. With the
             blessings of both families, we joyfully invite you to witness the
             beginning of our forever.
@@ -75,7 +75,7 @@ export function OurStorySection() {
                 sizes="(max-width: 768px) 100vw, 50vw"
               />
             </div>
-            <p className="mt-3 text-right font-serif-title text-sm italic text-[#781A3A]">
+            <p className="mt-3 text-right font-serif-title text-sm italic text-[#0B5D5B]">
               {COUPLE_PHOTOS[0].caption}
             </p>
           </div>
@@ -83,11 +83,11 @@ export function OurStorySection() {
           {/* Right Offset Editorial Column */}
           <div className="story-reveal flex flex-col gap-8 md:col-span-6 md:pl-6">
             <div className="border-l-2 border-[#D9A441]/60 pl-5">
-              <p className="font-display text-2xl italic leading-snug text-[#3D2525] sm:text-3xl">
+              <p className="font-display text-2xl italic leading-snug text-[#233332] sm:text-3xl">
                 &ldquo;{WEDDING_INFO.tagline}&rdquo;
               </p>
-              <p className="mt-3 text-sm leading-relaxed text-[#3D2525]/75">
-                On Saturday, 6 March 2027, our families gather in Owode Yewa,
+              <p className="mt-3 text-sm leading-relaxed text-[#233332]/75">
+                On Saturday, 13 March 2027, our families gather in Owode Yewa,
                 Ogun State to celebrate culture, gratitude, and lifelong
                 devotion.
               </p>
@@ -131,13 +131,13 @@ export function OurStorySection() {
             </div>
           </div>
           <div className="md:col-span-5 md:pl-6">
-            <span className="text-[10px] uppercase tracking-[0.34em] text-[#075C32]">
+            <span className="text-[10px] uppercase tracking-[0.34em] text-[#0B5D5B]">
               Celebration of Heritage
             </span>
-            <h3 className="mt-2 font-display text-3xl font-medium text-[#781A3A]">
+            <h3 className="mt-2 font-display text-3xl font-medium text-[#073D3B]">
               Joy Shared Together
             </h3>
-            <p className="mt-4 text-sm leading-relaxed text-[#3D2525]/80">
+            <p className="mt-4 text-sm leading-relaxed text-[#233332]/80">
               {WEDDING_INFO.closingQuote}
             </p>
           </div>

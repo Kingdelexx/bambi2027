@@ -414,21 +414,21 @@ export function InvitationBook({ onJumpToSection }: InvitationBookProps) {
 
       {/* Top Subtle Brand Bar */}
       <div className="relative z-20 mb-4 flex w-full max-w-5xl items-center justify-between px-2">
-        <span className="font-display text-lg font-semibold tracking-[0.18em] text-[#781A3A]">
+        <span className="font-display text-lg font-semibold tracking-[0.18em] text-[#073D3B]">
           BAMBI2027
         </span>
-        <div className="flex items-center gap-4 text-[11px] uppercase tracking-[0.22em] text-[#3D2525]/75">
+        <div className="flex items-center gap-4 text-[11px] uppercase tracking-[0.22em] text-[#233332]/75">
           <button
             type="button"
             onClick={() => onJumpToSection("wedding-details")}
-            className="hidden transition-colors hover:text-[#C81724] sm:inline"
+            className="hidden transition-colors hover:text-[#0B5D5B] sm:inline"
           >
             Details
           </button>
           <button
             type="button"
             onClick={() => onJumpToSection("rsvp")}
-            className="border border-[#781A3A]/40 px-3 py-1.5 text-[#781A3A] transition-colors hover:bg-[#781A3A] hover:text-[#FFFDF7]"
+            className="border border-[#0B5D5B]/40 px-3 py-1.5 text-[#0B5D5B] transition-colors hover:bg-[#0B5D5B] hover:text-[#FFFDF7]"
           >
             RSVP
           </button>
@@ -553,12 +553,12 @@ export function InvitationBook({ onJumpToSection }: InvitationBookProps) {
             onClick={() => goToChapter(activeIndex - 1)}
             disabled={activeIndex === 0}
             aria-label="Previous invitation page"
-            className="p-1 text-[#3D2525] transition-opacity hover:text-[#781A3A] disabled:opacity-30"
+            className="p-1 text-[#233332] transition-opacity hover:text-[#073D3B] disabled:opacity-30"
           >
             <ChevronLeft className="h-4 w-4" />
           </button>
 
-          <span className="min-w-[130px] text-center text-[11px] font-medium uppercase tracking-[0.2em] text-[#3D2525]">
+          <span className="min-w-[130px] text-center text-[11px] font-medium uppercase tracking-[0.2em] text-[#233332]">
             {CHAPTER_LABELS[activeIndex]}
           </span>
 
@@ -567,13 +567,13 @@ export function InvitationBook({ onJumpToSection }: InvitationBookProps) {
             onClick={() => goToChapter(activeIndex + 1)}
             disabled={activeIndex === CHAPTER_LABELS.length - 1}
             aria-label="Next invitation page"
-            className="p-1 text-[#3D2525] transition-opacity hover:text-[#781A3A] disabled:opacity-30"
+            className="p-1 text-[#233332] transition-opacity hover:text-[#073D3B] disabled:opacity-30"
           >
             <ChevronRight className="h-4 w-4" />
           </button>
         </div>
 
-        <p className="text-[10px] uppercase tracking-[0.26em] text-[#3D2525]/55">
+        <p className="text-[10px] uppercase tracking-[0.26em] text-[#233332]/55">
           {activeIndex === 0
             ? "Scroll or use arrows to turn pages"
             : `Page ${activeIndex + 1} of ${CHAPTER_LABELS.length}`}

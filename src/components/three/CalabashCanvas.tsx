@@ -24,8 +24,11 @@ export function CalabashCanvas({ className = "" }: { className?: string }) {
   const reducedMotion = useReducedMotion();
 
   useEffect(() => {
-    setWebglReady(hasWebGLSupport());
+    if (!hasWebGLSupport()) return;
     setIsMobile(window.innerWidth < 768);
+    // Let the book cover and typography paint first before initializing WebGL
+    const timer = window.setTimeout(() => setWebglReady(true), 120);
+    return () => window.clearTimeout(timer);
   }, []);
 
   if (!webglReady) {

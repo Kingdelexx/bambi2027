@@ -14,13 +14,13 @@ export function Footer() {
   };
 
   return (
-    <footer className="bg-[#3D2525] text-[#FFFDF7]">
+    <footer className="bg-[#073D3B] text-[#FFFDF7]">
       <div className="aso-oke-border h-1.5 w-full opacity-90" />
       <div className="mx-auto max-w-5xl px-5 py-16 text-center sm:px-8">
         <p className="font-display text-3xl font-medium tracking-[0.16em] text-[#FFFDF7] sm:text-4xl">
           {WEDDING_INFO.brand}
         </p>
-        <p className="mt-2 font-script text-3xl text-[#E9A1B8]">
+        <p className="mt-2 font-script text-3xl text-[#E7C26D]">
           Bamidele &amp; Abiola
         </p>
 

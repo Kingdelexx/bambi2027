@@ -34,9 +34,9 @@ export function MonogramCrest({ className = "" }: { className?: string }) {
         {/* Subtle inner botanical arc */}
         <path
           d="M22 44C22 26 40 15 62 15C84 15 102 26 102 44"
-          stroke="#075C32"
+          stroke="#0B5D5B"
           strokeWidth="0.9"
-          strokeOpacity="0.45"
+          strokeOpacity="0.55"
           className={reducedMotion ? "" : "animate-monogram-draw"}
         />
 
@@ -47,7 +47,7 @@ export function MonogramCrest({ className = "" }: { className?: string }) {
           textAnchor="middle"
           className="font-display italic"
           fill="none"
-          stroke="#781A3A"
+          stroke="#073D3B"
           strokeWidth="0.85"
           fontSize="30"
           letterSpacing="2"

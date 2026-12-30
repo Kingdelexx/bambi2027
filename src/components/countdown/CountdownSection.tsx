@@ -31,8 +31,8 @@ export function CountdownSection() {
         <OrnamentalDivider className="my-6" variant="gold" />
 
         {isPast ? (
-          <div className="mx-auto mt-6 max-w-xl border border-[#D9A441]/40 bg-[#3D2525]/40 p-8">
-            <p className="font-script text-4xl text-[#E9A1B8]">
+          <div className="mx-auto mt-6 max-w-xl border border-[#D9A441]/40 bg-[#073D3B]/55 p-8">
+            <p className="font-script text-4xl text-[#E7C26D]">
               Today We Celebrate Love
             </p>
             <p className="mt-3 text-sm text-[#FFFDF7]/85">
@@ -48,7 +48,7 @@ export function CountdownSection() {
             {items.map((item) => (
               <div
                 key={item.label}
-                className="border border-[#D9A441]/35 bg-[#3D2525]/35 px-4 py-6 backdrop-blur-xs"
+                className="border border-[#D9A441]/35 bg-[#042A29]/45 px-4 py-6 backdrop-blur-xs"
               >
                 <div className="font-display text-4xl font-semibold tabular-nums text-[#FFFDF7] transition-all duration-300 sm:text-6xl">
                   {mounted ? String(item.value).padStart(2, "0") : "--"}

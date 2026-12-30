@@ -137,10 +137,10 @@ export function AudioPlayer() {
       <button
         type="button"
         onClick={togglePlay}
-        className="flex items-center gap-2 text-xs font-medium tracking-wide text-[#3D2525] transition-colors hover:text-[#781A3A]"
+        className="flex items-center gap-2 text-xs font-medium tracking-wide text-[#233332] transition-colors hover:text-[#0B5D5B]"
         aria-label={isPlaying ? "Pause wedding music" : "Play wedding music"}
       >
-        <span className="flex h-7 w-7 items-center justify-center rounded-full bg-[#781A3A] text-[#FFFDF7]">
+        <span className="flex h-7 w-7 items-center justify-center rounded-full bg-[#0B5D5B] text-[#FFFDF7]">
           {isPlaying ? (
             <Pause className="h-3.5 w-3.5" />
           ) : (
@@ -161,7 +161,7 @@ export function AudioPlayer() {
         <button
           type="button"
           onClick={toggleMute}
-          className="ml-1 rounded-full p-1 text-[#3D2525]/70 transition-colors hover:text-[#781A3A]"
+          className="ml-1 rounded-full p-1 text-[#233332]/70 transition-colors hover:text-[#0B5D5B]"
           aria-label={isMuted ? "Unmute wedding music" : "Mute wedding music"}
         >
           {isMuted ? (

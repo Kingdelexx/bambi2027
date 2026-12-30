@@ -133,32 +133,32 @@ export function AdminDashboardClient({
   };
 
   return (
-    <div className="min-h-screen bg-[#F7EFE8] text-[#3D2525]">
+    <div className="min-h-screen bg-[#F7EFE8] text-[#233332]">
       <header className="border-b border-[#D9A441]/30 bg-[#FFFDF7]">
         <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4 px-5 py-4 sm:px-8">
           <div>
-            <span className="text-[10px] uppercase tracking-[0.32em] text-[#075C32]">
+            <span className="text-[10px] uppercase tracking-[0.32em] text-[#0B5D5B]">
               {WEDDING_INFO.brand} Admin Dashboard
             </span>
-            <h1 className="font-display text-2xl font-semibold text-[#781A3A]">
+            <h1 className="font-display text-2xl font-semibold text-[#073D3B]">
               Bamidele &amp; Abiola
             </h1>
           </div>
 
           <div className="flex items-center gap-4">
-            <span className="hidden text-xs text-[#3D2525]/70 sm:inline">
+            <span className="hidden text-xs text-[#233332]/70 sm:inline">
               {adminEmail}
             </span>
             <Link
               href="/"
-              className="text-xs uppercase tracking-[0.18em] text-[#3D2525]/75 hover:text-[#781A3A]"
+              className="text-xs uppercase tracking-[0.18em] text-[#233332]/75 hover:text-[#073D3B]"
             >
               View Site
             </Link>
             <button
               type="button"
               onClick={handleSignOut}
-              className="inline-flex items-center gap-1.5 border border-[#781A3A]/35 px-3.5 py-1.5 text-xs uppercase tracking-[0.18em] text-[#781A3A] transition-colors hover:bg-[#781A3A] hover:text-[#FFFDF7]"
+              className="inline-flex items-center gap-1.5 border border-[#073D3B]/35 px-3.5 py-1.5 text-xs uppercase tracking-[0.18em] text-[#073D3B] transition-colors hover:bg-[#073D3B] hover:text-[#FFFDF7]"
             >
               <LogOut className="h-3.5 w-3.5" />
               <span>Sign Out</span>
@@ -171,34 +171,34 @@ export function AdminDashboardClient({
         {/* KPI Summary Cards */}
         <div className="grid grid-cols-2 gap-4 lg:grid-cols-4">
           <div className="border border-[#D9A441]/35 bg-[#FFFDF7] p-5">
-            <p className="text-[10px] uppercase tracking-[0.26em] text-[#3D2525]/65">
+            <p className="text-[10px] uppercase tracking-[0.26em] text-[#233332]/65">
               Total Submissions
             </p>
-            <p className="mt-2 font-display text-4xl font-semibold text-[#3D2525]">
+            <p className="mt-2 font-display text-4xl font-semibold text-[#233332]">
               {stats.total}
             </p>
           </div>
           <div className="border border-[#D9A441]/35 bg-[#FFFDF7] p-5">
-            <p className="text-[10px] uppercase tracking-[0.26em] text-[#075C32]">
+            <p className="text-[10px] uppercase tracking-[0.26em] text-[#0B5D5B]">
               Confirmed Attending
             </p>
-            <p className="mt-2 font-display text-4xl font-semibold text-[#075C32]">
+            <p className="mt-2 font-display text-4xl font-semibold text-[#0B5D5B]">
               {stats.confirmedCount}
             </p>
           </div>
           <div className="border border-[#D9A441]/35 bg-[#FFFDF7] p-5">
-            <p className="text-[10px] uppercase tracking-[0.26em] text-[#C81724]">
+            <p className="text-[10px] uppercase tracking-[0.26em] text-[#0B5D5B]">
               Declined
             </p>
-            <p className="mt-2 font-display text-4xl font-semibold text-[#C81724]">
+            <p className="mt-2 font-display text-4xl font-semibold text-[#0B5D5B]">
               {stats.declinedCount}
             </p>
           </div>
           <div className="border border-[#D9A441]/35 bg-[#FFFDF7] p-5">
-            <p className="text-[10px] uppercase tracking-[0.26em] text-[#781A3A]">
+            <p className="text-[10px] uppercase tracking-[0.26em] text-[#073D3B]">
               Expected Attendees
             </p>
-            <p className="mt-2 font-display text-4xl font-semibold text-[#781A3A]">
+            <p className="mt-2 font-display text-4xl font-semibold text-[#073D3B]">
               {stats.expectedAttendees}
             </p>
           </div>
@@ -211,8 +211,8 @@ export function AdminDashboardClient({
             onClick={() => setActiveTab("rsvps")}
             className={`border-b-2 pb-3 text-xs font-medium uppercase tracking-[0.22em] transition-colors ${
               activeTab === "rsvps"
-                ? "border-[#781A3A] text-[#781A3A]"
-                : "border-transparent text-[#3D2525]/60 hover:text-[#3D2525]"
+                ? "border-[#073D3B] text-[#073D3B]"
+                : "border-transparent text-[#233332]/60 hover:text-[#233332]"
             }`}
           >
             Guest List ({rsvps.length})
@@ -222,8 +222,8 @@ export function AdminDashboardClient({
             onClick={() => setActiveTab("wishes")}
             className={`border-b-2 pb-3 text-xs font-medium uppercase tracking-[0.22em] transition-colors ${
               activeTab === "wishes"
-                ? "border-[#781A3A] text-[#781A3A]"
-                : "border-transparent text-[#3D2525]/60 hover:text-[#3D2525]"
+                ? "border-[#073D3B] text-[#073D3B]"
+                : "border-transparent text-[#233332]/60 hover:text-[#233332]"
             }`}
           >
             Guest Wishes ({wishes.length})
@@ -236,13 +236,13 @@ export function AdminDashboardClient({
             <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-center">
               <div className="flex flex-1 flex-wrap items-center gap-3">
                 <div className="relative flex-1 min-w-[220px]">
-                  <Search className="absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-[#3D2525]/45" />
+                  <Search className="absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-[#233332]/45" />
                   <input
                     type="search"
                     value={searchQuery}
                     onChange={(e) => setSearchQuery(e.target.value)}
                     placeholder="Search guest name, phone, or note..."
-                    className="w-full border border-[#3D2525]/25 bg-[#FFFDF7] py-2.5 pl-9 pr-4 text-sm focus:border-[#781A3A] focus:outline-none"
+                    className="w-full border border-[#233332]/25 bg-[#FFFDF7] py-2.5 pl-9 pr-4 text-sm focus:border-[#073D3B] focus:outline-none"
                   />
                 </div>
 
@@ -254,7 +254,7 @@ export function AdminDashboardClient({
                       e.target.value as "all" | "attending" | "declined"
                     )
                   }
-                  className="border border-[#3D2525]/25 bg-[#FFFDF7] px-3.5 py-2.5 text-sm focus:border-[#781A3A] focus:outline-none"
+                  className="border border-[#233332]/25 bg-[#FFFDF7] px-3.5 py-2.5 text-sm focus:border-[#073D3B] focus:outline-none"
                 >
                   <option value="all">All Responses</option>
                   <option value="attending">Attending</option>
@@ -265,7 +265,7 @@ export function AdminDashboardClient({
               <button
                 type="button"
                 onClick={handleExportCsv}
-                className="inline-flex items-center justify-center gap-2 border border-[#075C32] bg-[#075C32] px-5 py-2.5 text-xs font-medium uppercase tracking-[0.2em] text-[#FFFDF7] transition-colors hover:bg-[#054626]"
+                className="inline-flex items-center justify-center gap-2 border border-[#0B5D5B] bg-[#0B5D5B] px-5 py-2.5 text-xs font-medium uppercase tracking-[0.2em] text-[#FFFDF7] transition-colors hover:bg-[#052E2C]"
               >
                 <Download className="h-3.5 w-3.5" />
                 <span>Export CSV</span>
@@ -275,13 +275,13 @@ export function AdminDashboardClient({
             {/* Guest List Table */}
             <div className="mt-6 overflow-x-auto border border-[#D9A441]/30 bg-[#FFFDF7]">
               {filteredRsvps.length === 0 ? (
-                <div className="flex flex-col items-center justify-center p-12 text-center text-[#3D2525]/65">
+                <div className="flex flex-col items-center justify-center p-12 text-center text-[#233332]/65">
                   <Users className="h-8 w-8 text-[#D9A441]" />
                   <p className="mt-3 text-sm">No matching RSVP records found.</p>
                 </div>
               ) : (
                 <table className="w-full text-left text-sm">
-                  <thead className="border-b border-[#D9A441]/25 bg-[#F7EFE8]/70 text-[10px] uppercase tracking-[0.22em] text-[#3D2525]/70">
+                  <thead className="border-b border-[#D9A441]/25 bg-[#F7EFE8]/70 text-[10px] uppercase tracking-[0.22em] text-[#233332]/70">
                     <tr>
                       <th className="px-4 py-3.5">Guest Name</th>
                       <th className="px-4 py-3.5">Phone</th>
@@ -294,18 +294,18 @@ export function AdminDashboardClient({
                   <tbody className="divide-y divide-[#D9A441]/20">
                     {filteredRsvps.map((rsvp) => (
                       <tr key={rsvp.id} className="hover:bg-[#F7EFE8]/35">
-                        <td className="px-4 py-3.5 font-medium text-[#3D2525]">
+                        <td className="px-4 py-3.5 font-medium text-[#233332]">
                           {rsvp.full_name}
                         </td>
-                        <td className="px-4 py-3.5 text-[#3D2525]/80">
+                        <td className="px-4 py-3.5 text-[#233332]/80">
                           {rsvp.phone}
                         </td>
                         <td className="px-4 py-3.5">
                           <span
                             className={`inline-block px-2.5 py-0.5 text-[10px] font-medium uppercase tracking-[0.16em] ${
                               rsvp.attendance_status === "attending"
-                                ? "bg-[#075C32]/12 text-[#075C32]"
-                                : "bg-[#C81724]/12 text-[#C81724]"
+                                ? "bg-[#0B5D5B]/12 text-[#0B5D5B]"
+                                : "bg-[#0B5D5B]/12 text-[#0B5D5B]"
                             }`}
                           >
                             {rsvp.attendance_status}
@@ -316,10 +316,10 @@ export function AdminDashboardClient({
                             ? rsvp.guests_count
                             : "—"}
                         </td>
-                        <td className="max-w-xs px-4 py-3.5 text-xs text-[#3D2525]/80">
+                        <td className="max-w-xs px-4 py-3.5 text-xs text-[#233332]/80">
                           {rsvp.message || "—"}
                         </td>
-                        <td className="whitespace-nowrap px-4 py-3.5 text-xs text-[#3D2525]/60">
+                        <td className="whitespace-nowrap px-4 py-3.5 text-xs text-[#233332]/60">
                           {new Date(rsvp.created_at).toLocaleDateString()}
                         </td>
                       </tr>
@@ -332,7 +332,7 @@ export function AdminDashboardClient({
         ) : (
           <section className="mt-6 space-y-4">
             {wishes.length === 0 ? (
-              <div className="border border-[#D9A441]/30 bg-[#FFFDF7] p-10 text-center text-sm text-[#3D2525]/65">
+              <div className="border border-[#D9A441]/30 bg-[#FFFDF7] p-10 text-center text-sm text-[#233332]/65">
                 No guest wishes submitted yet.
               </div>
             ) : (
@@ -343,20 +343,20 @@ export function AdminDashboardClient({
                 >
                   <div>
                     <div className="flex items-center gap-3">
-                      <span className="font-medium text-[#781A3A]">
+                      <span className="font-medium text-[#073D3B]">
                         {wish.author_name}
                       </span>
                       <span
                         className={`px-2 py-0.5 text-[10px] uppercase tracking-[0.16em] ${
                           wish.is_approved
-                            ? "bg-[#075C32]/12 text-[#075C32]"
-                            : "bg-[#D9A441]/20 text-[#3D2525]"
+                            ? "bg-[#0B5D5B]/12 text-[#0B5D5B]"
+                            : "bg-[#D9A441]/20 text-[#233332]"
                         }`}
                       >
                         {wish.is_approved ? "Approved" : "Pending"}
                       </span>
                     </div>
-                    <p className="mt-2 font-display text-lg italic text-[#3D2525]">
+                    <p className="mt-2 font-display text-lg italic text-[#233332]">
                       &ldquo;{wish.message}&rdquo;
                     </p>
                   </div>
@@ -367,8 +367,8 @@ export function AdminDashboardClient({
                       onClick={() => handleToggleWishApproval(wish)}
                       className={`inline-flex items-center gap-1.5 border px-3 py-1.5 text-xs uppercase tracking-[0.16em] ${
                         wish.is_approved
-                          ? "border-[#3D2525]/30 text-[#3D2525]"
-                          : "border-[#075C32] bg-[#075C32] text-[#FFFDF7]"
+                          ? "border-[#233332]/30 text-[#233332]"
+                          : "border-[#0B5D5B] bg-[#0B5D5B] text-[#FFFDF7]"
                       }`}
                     >
                       {wish.is_approved ? (
@@ -387,7 +387,7 @@ export function AdminDashboardClient({
                       type="button"
                       onClick={() => handleDeleteWish(wish.id)}
                       aria-label="Delete wish"
-                      className="border border-[#C81724]/30 p-2 text-[#C81724] hover:bg-[#C81724] hover:text-white"
+                      className="border border-[#0B5D5B]/30 p-2 text-[#0B5D5B] hover:bg-[#0B5D5B] hover:text-white"
                     >
                       <Trash2 className="h-3.5 w-3.5" />
                     </button>

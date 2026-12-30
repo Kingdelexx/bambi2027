@@ -11,9 +11,9 @@ export function OrnamentalDivider({
 }: OrnamentalDividerProps) {
   const strokeColor =
     variant === "green"
-      ? "#075C32"
+      ? "#0B5D5B"
       : variant === "burgundy"
-      ? "#781A3A"
+      ? "#073D3B"
       : "#D9A441";
 
   return (
@@ -78,42 +78,42 @@ export function PalmCornerAccent({
     >
       <path
         d="M128 12C94 24 64 52 38 96"
-        stroke="#075C32"
+        stroke="#0B5D5B"
         strokeOpacity="0.32"
         strokeWidth="1.4"
         strokeLinecap="round"
       />
       <path
         d="M128 12C105 12 82 22 65 40"
-        stroke="#075C32"
+        stroke="#0B5D5B"
         strokeOpacity="0.25"
         strokeWidth="1.1"
         strokeLinecap="round"
       />
       <path
         d="M114 22C94 26 76 38 62 56"
-        stroke="#075C32"
+        stroke="#0B5D5B"
         strokeOpacity="0.24"
         strokeWidth="1.1"
         strokeLinecap="round"
       />
       <path
         d="M98 35C82 42 66 56 54 74"
-        stroke="#075C32"
+        stroke="#0B5D5B"
         strokeOpacity="0.24"
         strokeWidth="1.1"
         strokeLinecap="round"
       />
       <path
         d="M82 50C70 60 56 76 46 94"
-        stroke="#075C32"
+        stroke="#0B5D5B"
         strokeOpacity="0.22"
         strokeWidth="1.1"
         strokeLinecap="round"
       />
       <path
         d="M124 26C116 44 104 62 86 78"
-        stroke="#075C32"
+        stroke="#0B5D5B"
         strokeOpacity="0.2"
         strokeWidth="1.1"
         strokeLinecap="round"

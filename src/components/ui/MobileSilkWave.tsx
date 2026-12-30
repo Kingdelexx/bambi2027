@@ -24,9 +24,9 @@ export function MobileSilkWave() {
         >
           <defs>
             <linearGradient id="silkTopGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-              <stop offset="0%" stopColor="#781A3A" stopOpacity="0.24" />
-              <stop offset="50%" stopColor="#E9A1B8" stopOpacity="0.32" />
-              <stop offset="100%" stopColor="#D9A441" stopOpacity="0.16" />
+              <stop offset="0%" stopColor="#073D3B" stopOpacity="0.26" />
+              <stop offset="50%" stopColor="#0B5D5B" stopOpacity="0.24" />
+              <stop offset="100%" stopColor="#D9A441" stopOpacity="0.2" />
             </linearGradient>
           </defs>
           <path
@@ -56,10 +56,10 @@ export function MobileSilkWave() {
         >
           <defs>
             <linearGradient id="silkMidGrad" x1="0%" y1="50%" x2="100%" y2="50%">
-              <stop offset="0%" stopColor="#E9A1B8" stopOpacity="0.1" />
-              <stop offset="45%" stopColor="#781A3A" stopOpacity="0.2" />
-              <stop offset="75%" stopColor="#C81724" stopOpacity="0.14" />
-              <stop offset="100%" stopColor="#D9A441" stopOpacity="0.18" />
+              <stop offset="0%" stopColor="#8BBDB6" stopOpacity="0.14" />
+              <stop offset="45%" stopColor="#0B5D5B" stopOpacity="0.22" />
+              <stop offset="75%" stopColor="#D9A441" stopOpacity="0.16" />
+              <stop offset="100%" stopColor="#073D3B" stopOpacity="0.18" />
             </linearGradient>
           </defs>
           <path
@@ -82,9 +82,9 @@ export function MobileSilkWave() {
         >
           <defs>
             <linearGradient id="silkBottomGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-              <stop offset="0%" stopColor="#075C32" stopOpacity="0.14" />
-              <stop offset="50%" stopColor="#D9A441" stopOpacity="0.22" />
-              <stop offset="100%" stopColor="#781A3A" stopOpacity="0.2" />
+              <stop offset="0%" stopColor="#0B5D5B" stopOpacity="0.18" />
+              <stop offset="50%" stopColor="#D9A441" stopOpacity="0.24" />
+              <stop offset="100%" stopColor="#073D3B" stopOpacity="0.22" />
             </linearGradient>
           </defs>
           <path

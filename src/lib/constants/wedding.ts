@@ -17,14 +17,14 @@ export const WEDDING_INFO = {
     parents: "Mr and Mrs Bashir Adedeji",
     hometown: "Kajola, Okeho, Oyo State",
   },
-  dateDisplay: "Saturday, 6 March 2027",
-  shortDateDisplay: "6 March 2027",
+  dateDisplay: "Saturday, 13 March 2027",
+  shortDateDisplay: "13 March 2027",
   timeDisplay: "10:00 AM prompt",
   shortTimeDisplay: "10:00 AM",
   /**
-   * 6 March 2027 at 10:00 AM in Africa/Lagos (WAT, UTC+1, no DST)
+   * 13 March 2027 at 10:00 AM in Africa/Lagos (WAT, UTC+1, no DST)
    */
-  isoDateTimeLagos: "2027-03-06T10:00:00+01:00",
+  isoDateTimeLagos: "2027-03-13T10:00:00+01:00",
   timezone: "Africa/Lagos",
   venue: {
     name: "Ajayi Compound",

@@ -40,9 +40,9 @@ const pinyonScript = Pinyon_Script({
 export const metadata: Metadata = {
   title: "Bambi2027 — Bamidele & Abiola | Traditional Marriage Ceremony",
   description:
-    "You are cordially invited to the Traditional Marriage Ceremony of Abiola Unekwuojo Ajayi & Bamidele Opeyemi Adedeji on Saturday, 6 March 2027 at Ajayi Compound, Owode Yewa, Ogun State, Nigeria.",
+    "You are cordially invited to the Traditional Marriage Ceremony of Abiola Unekwuojo Ajayi & Bamidele Opeyemi Adedeji on Saturday, 13 March 2027 at Ajayi Compound, Owode Yewa, Ogun State, Nigeria.",
   openGraph: {
-    title: "Bambi2027 — Bamidele & Abiola | 6 March 2027",
+    title: "Bambi2027 — Bamidele & Abiola | 13 March 2027",
     description:
       "Two Families. One Love. Forever Begins. Join us in Owode Yewa, Ogun State, Nigeria.",
     type: "website",
@@ -58,7 +58,7 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#781A3A",
+  themeColor: "#073D3B",
   width: "device-width",
   initialScale: 1,
 };
@@ -73,7 +73,7 @@ export default function RootLayout({
       lang="en"
       className={`${cormorant.variable} ${playfair.variable} ${dmSans.variable} ${pinyonScript.variable}`}
     >
-      <body className="min-h-screen bg-[#FFFDF7] text-[#3D2525] antialiased selection:bg-[#781A3A] selection:text-[#FFFDF7]">
+      <body className="min-h-screen bg-[#FFFDF7] text-[#233332] antialiased selection:bg-[#0B5D5B] selection:text-[#FFFDF7]">
         {children}
       </body>
     </html>

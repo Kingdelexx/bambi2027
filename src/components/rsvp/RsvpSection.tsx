@@ -20,17 +20,17 @@ export function RsvpSection() {
     <section id="rsvp" className="bg-[#FFFDF7] py-24 sm:py-32">
       <div className="mx-auto max-w-3xl px-5 sm:px-8">
         <div className="text-center">
-          <span className="text-[11px] uppercase tracking-[0.38em] text-[#075C32]">
+          <span className="text-[11px] uppercase tracking-[0.38em] text-[#0B5D5B]">
             Kindly Respond
           </span>
-          <h2 className="mt-3 font-display text-4xl font-medium text-[#781A3A] sm:text-5xl">
+          <h2 className="mt-3 font-display text-4xl font-medium text-[#073D3B] sm:text-5xl">
             RSVP
           </h2>
-          <p className="mt-2 font-script text-3xl text-[#C81724]">
+          <p className="mt-2 font-script text-3xl text-[#D9A441]">
             Be Our Honoured Guest
           </p>
           <OrnamentalDivider className="my-6" variant="gold" />
-          <p className="mx-auto max-w-lg text-sm leading-relaxed text-[#3D2525]/80">
+          <p className="mx-auto max-w-lg text-sm leading-relaxed text-[#233332]/80">
             Kindly confirm your attendance for the traditional marriage ceremony
             of {WEDDING_INFO.bride.firstName} &amp;{" "}
             {WEDDING_INFO.groom.firstName} on {WEDDING_INFO.dateDisplay}.
@@ -51,7 +51,7 @@ export function RsvpSection() {
                   href={formUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center justify-center gap-2 border border-[#781A3A] bg-[#781A3A] px-7 py-3.5 text-xs font-medium uppercase tracking-[0.24em] text-[#FFFDF7] transition-colors hover:border-[#C81724] hover:bg-[#C81724]"
+                  className="inline-flex items-center justify-center gap-2 border border-[#0B5D5B] bg-[#0B5D5B] px-7 py-3.5 text-xs font-medium uppercase tracking-[0.24em] text-[#FFFDF7] transition-colors hover:border-[#073D3B] hover:bg-[#073D3B]"
                 >
                   <span>Open RSVP in Google Forms</span>
                   <ExternalLink className="h-3.5 w-3.5" />
@@ -60,12 +60,12 @@ export function RsvpSection() {
             </div>
           ) : (
             <div className="py-12 text-center">
-              <p className="font-display text-2xl italic text-[#781A3A]">
+              <p className="font-display text-2xl italic text-[#073D3B]">
                 RSVP Google Form Link Needed
               </p>
-              <p className="mx-auto mt-3 max-w-md text-xs leading-relaxed text-[#3D2525]/75">
+              <p className="mx-auto mt-3 max-w-md text-xs leading-relaxed text-[#233332]/75">
                 Add your Google Form URL to{" "}
-                <code className="bg-[#F7EFE8] px-1.5 py-0.5 text-[#781A3A]">
+                <code className="bg-[#F7EFE8] px-1.5 py-0.5 text-[#0B5D5B]">
                   NEXT_PUBLIC_RSVP_GOOGLE_FORM_URL
                 </code>{" "}
                 in <code className="bg-[#F7EFE8] px-1.5 py-0.5">.env.local</code>{" "}

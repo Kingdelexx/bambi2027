@@ -1,7 +1,7 @@
 # BAMBI2027 — Traditional Wedding Invitation Experience
 
 **Bamidele Opeyemi Adedeji & Abiola Unekwuojo Ajayi**  
-**Saturday, 6 March 2027 • 10:00 AM prompt**  
+**Saturday, 13 March 2027 • 10:00 AM prompt**  
 **Ajayi Compound, Owode Yewa, Ogun State, Nigeria**
 
 ---

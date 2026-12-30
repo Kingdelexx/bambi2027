@@ -75,7 +75,7 @@ export function CinematicIntro({ onComplete }: CinematicIntroProps) {
   return (
     <div
       ref={overlayRef}
-      className="fixed inset-0 z-50 flex touch-none flex-col items-center justify-center bg-[#3D2525] px-6 text-center text-[#FFFDF7]"
+      className="fixed inset-0 z-50 flex touch-none flex-col items-center justify-center bg-[#073D3B] px-6 text-center text-[#FFFDF7]"
       role="status"
       aria-label="Loading Bambi2027 wedding invitation"
     >
@@ -95,7 +95,7 @@ export function CinematicIntro({ onComplete }: CinematicIntroProps) {
 
       <p
         ref={textRef}
-        className="font-script text-3xl text-[#E9A1B8] sm:text-4xl"
+        className="font-script text-3xl text-[#E7C26D] sm:text-4xl"
       >
         {WEDDING_INFO.subtitle}
       </p>

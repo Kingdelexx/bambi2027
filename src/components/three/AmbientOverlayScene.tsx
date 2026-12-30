@@ -166,14 +166,14 @@ export function AmbientOverlayScene({
 
     const heartMats = [
       new THREE.MeshStandardMaterial({
-        color: new THREE.Color("#C81724"),
+        color: new THREE.Color("#0B5D5B"),
         roughness: 0.32,
         metalness: 0.22,
         transparent: true,
         opacity: 0.78,
       }),
       new THREE.MeshStandardMaterial({
-        color: new THREE.Color("#E9A1B8"),
+        color: new THREE.Color("#8BBDB6"),
         roughness: 0.35,
         metalness: 0.18,
         transparent: true,
@@ -206,7 +206,7 @@ export function AmbientOverlayScene({
 
     const petalMats = [
       new THREE.MeshStandardMaterial({
-        color: new THREE.Color("#E9A1B8"),
+        color: new THREE.Color("#8BBDB6"),
         roughness: 0.55,
         side: THREE.DoubleSide,
         transparent: true,
@@ -220,7 +220,7 @@ export function AmbientOverlayScene({
         opacity: 0.7,
       }),
       new THREE.MeshStandardMaterial({
-        color: new THREE.Color("#A83858"),
+        color: new THREE.Color("#0B5D5B"),
         roughness: 0.55,
         side: THREE.DoubleSide,
         transparent: true,

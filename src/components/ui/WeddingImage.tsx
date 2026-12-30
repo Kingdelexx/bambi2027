@@ -40,7 +40,7 @@ export function WeddingImage({
           style={{ objectPosition }}
         />
       ) : (
-        <div className="flex h-full w-full flex-col items-center justify-center p-6 text-center text-[#781A3A]/70">
+        <div className="flex h-full w-full flex-col items-center justify-center p-6 text-center text-[#0B5D5B]/70">
           <span className="font-display text-xl italic">Bambi2027</span>
           <span className="mt-1 text-xs uppercase tracking-[0.2em]">
             Photograph Placeholder

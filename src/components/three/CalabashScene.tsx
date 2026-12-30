@@ -21,7 +21,7 @@ interface FloatingPetalData {
  * Generates a procedural carved calabash texture inspired by traditional
  * Nigerian / Yoruba gourd pyrography (warm ochre, burnt umber & geometric bands).
  */
-function createCarvedCalabashTextures(size = 1024): {
+function createCarvedCalabashTextures(size = 512): {
   map: THREE.CanvasTexture;
   bumpMap: THREE.CanvasTexture;
 } {
@@ -280,7 +280,7 @@ export function CalabashScene({ reducedMotion }: CalabashSceneProps) {
     });
 
     const palmMaterial = new THREE.MeshStandardMaterial({
-      color: new THREE.Color("#075C32"),
+      color: new THREE.Color("#0B5D5B"),
       roughness: 0.55,
       metalness: 0.05,
       side: THREE.DoubleSide,
@@ -288,7 +288,7 @@ export function CalabashScene({ reducedMotion }: CalabashSceneProps) {
 
     const petalMaterials = [
       new THREE.MeshStandardMaterial({
-        color: new THREE.Color("#E9A1B8"),
+        color: new THREE.Color("#8BBDB6"),
         roughness: 0.58,
         metalness: 0.04,
         side: THREE.DoubleSide,
@@ -300,9 +300,9 @@ export function CalabashScene({ reducedMotion }: CalabashSceneProps) {
         side: THREE.DoubleSide,
       }),
       new THREE.MeshStandardMaterial({
-        color: new THREE.Color("#A83858"),
-        roughness: 0.55,
-        metalness: 0.06,
+        color: new THREE.Color("#D9A441"),
+        roughness: 0.5,
+        metalness: 0.25,
         side: THREE.DoubleSide,
       }),
     ];
@@ -437,7 +437,7 @@ export function CalabashScene({ reducedMotion }: CalabashSceneProps) {
       <directionalLight
         position={[-4, 2, -2]}
         intensity={0.55}
-        color="#E9A1B8"
+        color="#8BBDB6"
       />
       <pointLight position={[0, -2, 3]} intensity={0.45} color="#D9A441" />
 
