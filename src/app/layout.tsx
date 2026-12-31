@@ -1,41 +1,8 @@
 import type { Metadata, Viewport } from "next";
-import {
-  Cormorant_Garamond,
-  Playfair_Display,
-  DM_Sans,
-  Pinyon_Script,
-} from "next/font/google";
 import "./globals.css";
 
-const cormorant = Cormorant_Garamond({
-  subsets: ["latin"],
-  weight: ["400", "600"],
-  style: ["normal", "italic"],
-  variable: "--font-cormorant",
-  display: "swap",
-});
-
-const playfair = Playfair_Display({
-  subsets: ["latin"],
-  weight: ["400", "600"],
-  style: ["normal"],
-  variable: "--font-playfair",
-  display: "swap",
-});
-
-const dmSans = DM_Sans({
-  subsets: ["latin"],
-  weight: ["400", "500"],
-  variable: "--font-dm-sans",
-  display: "swap",
-});
-
-const pinyonScript = Pinyon_Script({
-  subsets: ["latin"],
-  weight: ["400"],
-  variable: "--font-script-hand",
-  display: "swap",
-});
+const GOOGLE_FONTS_URL =
+  "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Playfair+Display:wght@400;600&family=DM+Sans:wght@400;500&family=Pinyon+Script&display=swap";
 
 export const metadata: Metadata = {
   title: "Bambi2027 — Bamidele & Abiola | Traditional Marriage Ceremony",
@@ -69,10 +36,16 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html
-      lang="en"
-      className={`${cormorant.variable} ${playfair.variable} ${dmSans.variable} ${pinyonScript.variable}`}
-    >
+    <html lang="en">
+      <head>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link
+          rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossOrigin="anonymous"
+        />
+        <link rel="stylesheet" href={GOOGLE_FONTS_URL} />
+      </head>
       <body className="min-h-screen bg-[#FFFDF7] text-[#233332] antialiased selection:bg-[#0B5D5B] selection:text-[#FFFDF7]">
         {children}
       </body>

@@ -10,6 +10,10 @@
   --color-cream: #F7EFE8;
   --color-espresso: #233332;
   --color-white: #FFFFFF;
+  --font-cormorant: "Cormorant Garamond", Georgia, serif;
+  --font-playfair: "Playfair Display", Georgia, serif;
+  --font-dm-sans: "DM Sans", system-ui, -apple-system, sans-serif;
+  --font-script-hand: "Pinyon Script", cursive;
 }
 
 @theme inline {
